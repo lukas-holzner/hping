@@ -1,3 +1,15 @@
+## [0.8.2](https://github.com/lukas-holzner/hping/compare/v0.8.1...v0.8.2) (2026-11-30)
+
+### Dependencies
+
+* **deps-dev:** bump filelock from 4.2.12 to 4.3.1 ([cee12f5](https://github.com/lukas-holzner/hping/commit/cee12f56a8fc997895e7d44e56236c962a164b96))
+* **deps-dev:** bump packaging from 26.3 to 26.4 ([76b516a](https://github.com/lukas-holzner/hping/commit/76b516ae8590f42f3c7f96b0d4b59700e6aa9d1a))
+* **deps-dev:** bump python-discovery from 1.9.6 to 1.9.7 ([c222032](https://github.com/lukas-holzner/hping/commit/c222032a5cc2b0dc3df7a0127ff83046021eee08))
+* **deps-dev:** bump pyyaml from 6.0.3 to 6.0.4 ([490719c](https://github.com/lukas-holzner/hping/commit/490719c9e65d36ece1e3c402968f14d3f1849cda))
+* **deps-dev:** bump virtualenv from 21.15.7 to 21.15.13 ([2957960](https://github.com/lukas-holzner/hping/commit/2957960450426c97479c90a6d5d2cf1726058c25))
+* **deps:** bump certifi from 2026.10.23 to 2026.11.20 ([3a0c7b7](https://github.com/lukas-holzner/hping/commit/3a0c7b7b5ad3699f5041c84709c88bdc4874e019))
+* **deps:** bump httpx from 0.28.1 to 0.29.0 ([153ae14](https://github.com/lukas-holzner/hping/commit/153ae144fc530c678540e8263484807ff3f9bb31))
+
 ## [0.8.1](https://github.com/lukas-holzner/hping/compare/v0.8.0...v0.8.1) (2026-11-23)
 
 ### Dependencies
