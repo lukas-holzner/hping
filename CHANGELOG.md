@@ -1,3 +1,13 @@
+## [0.8.3](https://github.com/lukas-holzner/hping/compare/v0.8.2...v0.8.3) (2026-12-07)
+
+### Dependencies
+
+* **deps-dev:** bump coverage from 7.17.3 to 7.18.0 ([4a14193](https://github.com/lukas-holzner/hping/commit/4a14193578a41b525dca298b175badf66783dfcf))
+* **deps-dev:** bump filelock from 4.3.1 to 4.3.2 ([cb9e17f](https://github.com/lukas-holzner/hping/commit/cb9e17fd70fba431c387f5da1e6700b126fd74af))
+* **deps-dev:** bump platformdirs from 4.14.8 to 4.14.9 ([83dc0dc](https://github.com/lukas-holzner/hping/commit/83dc0dc2e54ba1f690484e2a05d980da9b1fe10d))
+* **deps-dev:** bump virtualenv from 21.15.13 to 21.15.14 ([c514ff7](https://github.com/lukas-holzner/hping/commit/c514ff7b5481d90aab43ac5974ddd3492833969d))
+* **deps:** bump idna from 3.20 to 3.21 ([25e190c](https://github.com/lukas-holzner/hping/commit/25e190c83c1ab9872e50f26a2f4a9e5cbdd086f2))
+
 ## [0.8.2](https://github.com/lukas-holzner/hping/compare/v0.8.1...v0.8.2) (2026-11-30)
 
 ### Dependencies
