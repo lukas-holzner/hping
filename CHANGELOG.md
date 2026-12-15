@@ -1,3 +1,13 @@
+## [0.8.4](https://github.com/lukas-holzner/hping/compare/v0.8.3...v0.8.4) (2026-12-15)
+
+### Dependencies
+
+* **deps-dev:** bump black from 26.10.1 to 26.12.0 ([b5a0e09](https://github.com/lukas-holzner/hping/commit/b5a0e090bbde2e2e1263a659ff69249e0a24470e))
+* **deps-dev:** bump distlib from 0.4.4 to 0.4.5 ([3acdb72](https://github.com/lukas-holzner/hping/commit/3acdb7265064b3de71f2ea595796ddf47cc91c54))
+* **deps-dev:** bump platformdirs from 4.14.9 to 4.14.10 ([af162b6](https://github.com/lukas-holzner/hping/commit/af162b6834f61d8d9453360cd7f422485ef3233c))
+* **deps-dev:** bump python-discovery from 1.9.7 to 1.9.11 ([ef3756c](https://github.com/lukas-holzner/hping/commit/ef3756c05c17f1beb046c7a843aef979a7c15bf5))
+* **deps-dev:** bump virtualenv from 21.15.14 to 21.17.3 ([29c05c7](https://github.com/lukas-holzner/hping/commit/29c05c7ada3ef4251d36bb7e50f95c9adf3a0e50))
+
 ## [0.8.3](https://github.com/lukas-holzner/hping/compare/v0.8.2...v0.8.3) (2026-12-07)
 
 ### Dependencies
