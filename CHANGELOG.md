@@ -1,3 +1,11 @@
+## [0.8.5](https://github.com/lukas-holzner/hping/compare/v0.8.4...v0.8.5) (2026-12-21)
+
+### Dependencies
+
+* **deps-dev:** bump filelock from 4.3.2 to 4.6.2 ([2e5e4ac](https://github.com/lukas-holzner/hping/commit/2e5e4acabed7232437da3fe6f3be928120610fba))
+* **deps-dev:** bump platformdirs from 4.14.10 to 4.16.0 ([2c4b201](https://github.com/lukas-holzner/hping/commit/2c4b201a2684781b72f7c59c7c349f48d5c3fc1a))
+* **deps-dev:** bump python-discovery from 1.9.11 to 1.9.14 ([d05bd6f](https://github.com/lukas-holzner/hping/commit/d05bd6f0c526f3652b25b06bed31616fd1315e01))
+
 ## [0.8.4](https://github.com/lukas-holzner/hping/compare/v0.8.3...v0.8.4) (2026-12-15)
 
 ### Dependencies
