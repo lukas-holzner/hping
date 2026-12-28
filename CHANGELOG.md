@@ -1,3 +1,10 @@
+## [0.8.6](https://github.com/lukas-holzner/hping/compare/v0.8.5...v0.8.6) (2026-12-28)
+
+### Dependencies
+
+* **deps-dev:** bump pygments from 2.21.0 to 2.21.1 ([0e6589e](https://github.com/lukas-holzner/hping/commit/0e6589e681d68ccb2bd47a34f1204e814e806731))
+* **deps-dev:** bump python-discovery from 1.9.14 to 1.9.16 ([8a6328c](https://github.com/lukas-holzner/hping/commit/8a6328c2aae68b3cc16c3b680aa9356f0c6ea4a5))
+
 ## [0.8.5](https://github.com/lukas-holzner/hping/compare/v0.8.4...v0.8.5) (2026-12-21)
 
 ### Dependencies
